@@ -16,20 +16,6 @@ The project is intentionally designed as a small but extensible security-style t
 
 ---
 
-## Project Structure
-
-autolog/
-│
-├── src/
-│   └── autolog.py        # Core log parsing and analysis logic
-│
-├── logs/
-│   └── sample.log        # Example log file for testing
-│
-└── README.md             # Project documentation
-
----
-
 ## How It Works
 
 1. Reads a log file as input
